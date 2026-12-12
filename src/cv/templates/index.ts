@@ -1,7 +1,7 @@
 import type { AccentId, Cv, TemplateId } from '../model.ts';
 import { documentHtml, type Accent, type Ctx, type Parts } from './base.ts';
 import { SAMPLE_PHOTO, withSample } from './sample.ts';
-import { accentMinimal, classic, compass, gallery, horizon, darkSidebar, headerBand, softSidebar, timeline } from './layouts.ts';
+import { accentMinimal, almanac, bento, brief, classic, compass, darkSidebar, duet, dusk, facet, gallery, harbour, headerBand, horizon, ledger, letterhead, marker, mosaic, orbit, pebble, rail, shelf, slant, softSidebar, stride, summit, terrace, timeline, wave } from './layouts.ts';
 
 export type { Accent } from './base.ts';
 // photoSlot: designed around a photo ("With photo" filter). ats: one column, read top to bottom.
@@ -16,6 +16,26 @@ export const TEMPLATES: TemplateInfo[] = [
   { id: 'section-bars', name: 'Compass', photoSlot: false, ats: true, render: compass },
   { id: 'framed', name: 'Gallery', photoSlot: false, ats: false, render: gallery },
   { id: 'horizon', name: 'Horizon', photoSlot: true, ats: false, render: horizon },
+  { id: 'ledger', name: 'Ledger', photoSlot: false, ats: true, render: ledger },
+  { id: 'almanac', name: 'Almanac', photoSlot: false, ats: false, render: almanac },
+  { id: 'harbour', name: 'Harbour', photoSlot: true, ats: false, render: harbour },
+  { id: 'marker', name: 'Marker', photoSlot: false, ats: true, render: marker },
+  { id: 'mosaic', name: 'Mosaic', photoSlot: true, ats: false, render: mosaic },
+  { id: 'brief', name: 'Brief', photoSlot: false, ats: true, render: brief },
+  { id: 'duet', name: 'Duet', photoSlot: true, ats: false, render: duet },
+  { id: 'letterhead', name: 'Letterhead', photoSlot: false, ats: true, render: letterhead },
+  { id: 'slant', name: 'Slant', photoSlot: true, ats: false, render: slant },
+  { id: 'rail', name: 'Rail', photoSlot: false, ats: false, render: rail },
+  { id: 'bento', name: 'Bento', photoSlot: true, ats: false, render: bento },
+  { id: 'pebble', name: 'Pebble', photoSlot: true, ats: false, render: pebble },
+  { id: 'terrace', name: 'Terrace', photoSlot: true, ats: false, render: terrace },
+  { id: 'wave', name: 'Wave', photoSlot: true, ats: false, render: wave },
+  { id: 'summit', name: 'Summit', photoSlot: true, ats: false, render: summit },
+  { id: 'facet', name: 'Facet', photoSlot: true, ats: false, render: facet },
+  { id: 'dusk', name: 'Dusk', photoSlot: true, ats: false, render: dusk },
+  { id: 'shelf', name: 'Shelf', photoSlot: true, ats: true, render: shelf },
+  { id: 'orbit', name: 'Orbit', photoSlot: true, ats: false, render: orbit },
+  { id: 'stride', name: 'Stride', photoSlot: true, ats: false, render: stride },
 ];
 export const templateInfo = (id: TemplateId) => TEMPLATES.find(t => t.id === id) ?? TEMPLATES[0];
 

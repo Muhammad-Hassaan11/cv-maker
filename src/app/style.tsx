@@ -39,7 +39,7 @@ export default function CvStyle(){
    {cv.photo.on&&!!draft.photo&&<Touch label="Change photo" onPress={()=>setSheet(true)} style={{alignSelf:'flex-end',marginTop:-10}}><Txt variant="small" style={{color:colors.accent,fontFamily:fonts.semibold}}>Change photo</Txt></Touch>}
    <View onLayout={e=>setWidth(e.nativeEvent.layout.width)}>
     {width>0&&<FlatList ref={list} data={shown} horizontal keyExtractor={t=>t.id} showsHorizontalScrollIndicator={false} snapToInterval={item} decelerationRate="fast" // Keep every template mounted: Android blanks a WebView that is detached or remounted while swiping.
-     initialNumToRender={TEMPLATES.length} windowSize={21} removeClippedSubviews={false}
+     initialNumToRender={TEMPLATES.length} windowSize={TEMPLATES.length*2+1} removeClippedSubviews={false}
      contentContainerStyle={{paddingHorizontal:side}} getItemLayout={(_,i)=>({length:item,offset:item*i,index:i})}
      onMomentumScrollEnd={e=>{const i=Math.round(e.nativeEvent.contentOffset.x/item);if(i!==index)go(i);}}
      renderItem={({item:t,index:i})=><View style={{width:item,paddingHorizontal:8}}>
