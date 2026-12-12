@@ -2,7 +2,7 @@
 
 An app for making a resume or CV and saving it as a PDF. It runs on Android, iOS and the web, works offline, and needs no account or server. Built with Expo SDK 57, React Native 0.86 and Expo Router.
 
-- Nine templates, five accent colours, resume and CV modes, optional photo from the gallery or camera.
+- Twenty-nine templates, five accent colours, resume and CV modes, optional photo from the gallery or camera.
 - A live preview that is the same HTML the PDF is printed from.
 - Drafts save on the device about a second after each edit.
 - Phones share the PDF through the system share sheet. The web opens the browser print window, where you choose "Save as PDF".
