@@ -1,0 +1,41 @@
+# dependencies
+node_modules/
+
+# Expo and Metro
+.expo/
+dist/
+web-build/
+expo-env.d.ts
+.metro-health-check*
+
+# generated native folders
+/android/
+/ios/
+.kotlin/
+
+# signing files and keys
+*.jks
+*.keystore
+*.p8
+*.p12
+*.key
+*.pem
+*.mobileprovision
+google-services.json
+GoogleService-Info.plist
+
+# environment files
+.env
+.env.*
+
+# test output
+test-results/
+playwright-report/
+
+# misc
+npm-debug.*
+*.tsbuildinfo
+*.apk
+*.aab
+*.orig
+.DS_Store
